@@ -51,4 +51,4 @@ Gen AI is a project focused on generating CIFAR-10-like images using Generative 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
 
 
-For any inquiries or support, please contact [abhijeetmaharana77@.com](mailto:abhijeetmaharana77@gmail.com).
+For any inquiries or support, please contact [taurmadhuri725@gmail.com](mailto:taurmadhuri725@gmail.com).
